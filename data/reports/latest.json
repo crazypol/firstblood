@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T11:53:46.404120",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T06:26:10.604630",
   "total_repos": 12,
   "total_ai_repos": 6,
   "categories": [
@@ -83,9 +83,9 @@
         "ai-penetration-testing",
         "autonomous-exploit-testing"
       ],
-      "stars": 17160,
-      "stars_today": 2615,
-      "forks": 3044,
+      "stars": 18259,
+      "stars_today": 2614,
+      "forks": 3138,
       "author": "BitterSecurity",
       "author_url": "https://github.com/BitterSecurity",
       "ai_category": "llm",
@@ -95,7 +95,7 @@
       "summary_zh": "",
       "summary_en": "",
       "first_seen": "",
-      "fetched_at": "2026-12-16T11:53:39.195315"
+      "fetched_at": "2026-12-17T06:26:03.189536"
     },
     {
       "rank": 2,
@@ -125,9 +125,9 @@
         "video-editing",
         "video-generation"
       ],
-      "stars": 107794,
-      "stars_today": 2126,
-      "forks": 10152,
+      "stars": 108989,
+      "stars_today": 2118,
+      "forks": 10159,
       "author": "heygen-com",
       "author_url": "https://github.com/heygen-com",
       "ai_category": "agent",
@@ -137,7 +137,7 @@
       "summary_zh": "",
       "summary_en": "",
       "first_seen": "",
-      "fetched_at": "2026-12-16T11:53:39.193700"
+      "fetched_at": "2026-12-17T06:26:03.188156"
     },
     {
       "rank": 3,
@@ -146,9 +146,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "topics": [],
-      "stars": 348972,
+      "stars": 349946,
       "stars_today": 1313,
-      "forks": 29641,
+      "forks": 29679,
       "author": "mattpocock",
       "author_url": "https://github.com/mattpocock",
       "ai_category": "uncategorized",
@@ -156,7 +156,7 @@
       "summary_zh": "",
       "summary_en": "",
       "first_seen": "",
-      "fetched_at": "2026-12-16T11:53:39.194819"
+      "fetched_at": "2026-12-17T06:26:03.189101"
     },
     {
       "rank": 4,
@@ -176,9 +176,9 @@
         "minecraft-java",
         "voxel"
       ],
-      "stars": 14467,
+      "stars": 14952,
       "stars_today": 1040,
-      "forks": 2583,
+      "forks": 2518,
       "author": "horizon-rust",
       "author_url": "https://github.com/horizon-rust",
       "ai_category": "uncategorized",
@@ -186,7 +186,7 @@
       "summary_zh": "",
       "summary_en": "",
       "first_seen": "",
-      "fetched_at": "2026-12-16T11:53:39.196326"
+      "fetched_at": "2026-12-17T06:26:03.190417"
     },
     {
       "rank": 5,
@@ -200,9 +200,9 @@
         "ms-teams",
         "rust"
       ],
-      "stars": 2233,
-      "stars_today": 830,
-      "forks": 261,
+      "stars": 2734,
+      "stars_today": 825,
+      "forks": 295,
       "author": "danieldaeschle",
       "author_url": "https://github.com/danieldaeschle",
       "ai_category": "uncategorized",
@@ -210,78 +210,10 @@
       "summary_zh": "",
       "summary_en": "",
       "first_seen": "",
-      "fetched_at": "2026-12-16T11:53:39.193163"
+      "fetched_at": "2026-12-17T06:26:03.187711"
     },
     {
       "rank": 6,
-      "name": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 9489,
-      "stars_today": 621,
-      "forks": 1220,
-      "author": "openai",
-      "author_url": "https://github.com/openai",
-      "ai_category": "uncategorized",
-      "ai_subcategories": [],
-      "summary_zh": "",
-      "summary_en": "",
-      "first_seen": "",
-      "fetched_at": "2026-12-16T11:53:39.192481"
-    },
-    {
-      "rank": 7,
-      "name": "Zaneris/passenger",
-      "url": "https://github.com/Zaneris/passenger",
-      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "language": "C#",
-      "topics": [
-        "avalonia",
-        "csharp",
-        "debugger",
-        "dotnet",
-        "ide",
-        "mcp",
-        "profiler",
-        "roslyn"
-      ],
-      "stars": 1661,
-      "stars_today": 521,
-      "forks": 120,
-      "author": "Zaneris",
-      "author_url": "https://github.com/Zaneris",
-      "ai_category": "mcp",
-      "ai_subcategories": [],
-      "summary_zh": "",
-      "summary_en": "",
-      "first_seen": "",
-      "fetched_at": "2026-12-16T11:53:39.195828"
-    },
-    {
-      "rank": 8,
-      "name": "jamwithai/production-agentic-rag-course",
-      "url": "https://github.com/jamwithai/production-agentic-rag-course",
-      "description": "",
-      "language": "Python",
-      "topics": [],
-      "stars": 10686,
-      "stars_today": 170,
-      "forks": 2333,
-      "author": "jamwithai",
-      "author_url": "https://github.com/jamwithai",
-      "ai_category": "agent",
-      "ai_subcategories": [
-        "rag"
-      ],
-      "summary_zh": "",
-      "summary_en": "",
-      "first_seen": "",
-      "fetched_at": "2026-12-16T11:53:39.196810"
-    },
-    {
-      "rank": 9,
       "name": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
@@ -308,9 +240,9 @@
         "pakistani-developer",
         "ai-agents"
       ],
-      "stars": 70671,
-      "stars_today": 160,
-      "forks": 6989,
+      "stars": 71619,
+      "stars_today": 753,
+      "forks": 7046,
       "author": "shanraisshan",
       "author_url": "https://github.com/shanraisshan",
       "ai_category": "agent",
@@ -320,7 +252,75 @@
       "summary_zh": "",
       "summary_en": "",
       "first_seen": "",
-      "fetched_at": "2026-12-16T11:53:39.194226"
+      "fetched_at": "2026-12-17T06:26:03.188603"
+    },
+    {
+      "rank": 7,
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 10416,
+      "stars_today": 620,
+      "forks": 1282,
+      "author": "openai",
+      "author_url": "https://github.com/openai",
+      "ai_category": "uncategorized",
+      "ai_subcategories": [],
+      "summary_zh": "",
+      "summary_en": "",
+      "first_seen": "",
+      "fetched_at": "2026-12-17T06:26:03.187122"
+    },
+    {
+      "rank": 8,
+      "name": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "language": "C#",
+      "topics": [
+        "avalonia",
+        "csharp",
+        "debugger",
+        "dotnet",
+        "ide",
+        "mcp",
+        "profiler",
+        "roslyn"
+      ],
+      "stars": 1968,
+      "stars_today": 523,
+      "forks": 143,
+      "author": "Zaneris",
+      "author_url": "https://github.com/Zaneris",
+      "ai_category": "mcp",
+      "ai_subcategories": [],
+      "summary_zh": "",
+      "summary_en": "",
+      "first_seen": "",
+      "fetched_at": "2026-12-17T06:26:03.189979"
+    },
+    {
+      "rank": 9,
+      "name": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "description": "",
+      "language": "Python",
+      "topics": [],
+      "stars": 11027,
+      "stars_today": 173,
+      "forks": 2363,
+      "author": "jamwithai",
+      "author_url": "https://github.com/jamwithai",
+      "ai_category": "agent",
+      "ai_subcategories": [
+        "rag"
+      ],
+      "summary_zh": "",
+      "summary_en": "",
+      "first_seen": "",
+      "fetched_at": "2026-12-17T06:26:03.190822"
     },
     {
       "rank": 10,
@@ -345,9 +345,9 @@
         "infrastructure-as-code",
         "iac"
       ],
-      "stars": 40300,
+      "stars": 40577,
       "stars_today": 48,
-      "forks": 1050,
+      "forks": 1072,
       "author": "aquasecurity",
       "author_url": "https://github.com/aquasecurity",
       "ai_category": "uncategorized",
@@ -355,7 +355,7 @@
       "summary_zh": "",
       "summary_en": "",
       "first_seen": "",
-      "fetched_at": "2026-12-16T11:53:39.197892"
+      "fetched_at": "2026-12-17T06:26:03.191767"
     },
     {
       "rank": 11,
@@ -380,9 +380,9 @@
         "hacktoberfest",
         "hacktoberfest2020"
       ],
-      "stars": 40461,
-      "stars_today": 27,
-      "forks": 2290,
+      "stars": 40770,
+      "stars_today": 33,
+      "forks": 2240,
       "author": "gofiber",
       "author_url": "https://github.com/gofiber",
       "ai_category": "uncategorized",
@@ -390,7 +390,7 @@
       "summary_zh": "",
       "summary_en": "",
       "first_seen": "",
-      "fetched_at": "2026-12-16T11:53:39.198467"
+      "fetched_at": "2026-12-17T06:26:03.192263"
     },
     {
       "rank": 12,
@@ -408,9 +408,9 @@
         "transformer",
         "vllm"
       ],
-      "stars": 3294,
+      "stars": 3410,
       "stars_today": 6,
-      "forks": 3046,
+      "forks": 3055,
       "author": "vllm-project",
       "author_url": "https://github.com/vllm-project",
       "ai_category": "llm",
@@ -421,172 +421,10 @@
       "summary_zh": "",
       "summary_en": "",
       "first_seen": "",
-      "fetched_at": "2026-12-16T11:53:39.197381"
+      "fetched_at": "2026-12-17T06:26:03.191327"
     }
   ],
-  "new_entrants": [
-    {
-      "rank": 7,
-      "name": "Zaneris/passenger",
-      "url": "https://github.com/Zaneris/passenger",
-      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "language": "C#",
-      "topics": [
-        "avalonia",
-        "csharp",
-        "debugger",
-        "dotnet",
-        "ide",
-        "mcp",
-        "profiler",
-        "roslyn"
-      ],
-      "stars": 1661,
-      "stars_today": 521,
-      "forks": 120,
-      "author": "Zaneris",
-      "author_url": "https://github.com/Zaneris",
-      "ai_category": "mcp",
-      "ai_subcategories": [],
-      "summary_zh": "",
-      "summary_en": "",
-      "first_seen": "",
-      "fetched_at": "2026-12-16T11:53:39.195828"
-    },
-    {
-      "rank": 8,
-      "name": "jamwithai/production-agentic-rag-course",
-      "url": "https://github.com/jamwithai/production-agentic-rag-course",
-      "description": "",
-      "language": "Python",
-      "topics": [],
-      "stars": 10686,
-      "stars_today": 170,
-      "forks": 2333,
-      "author": "jamwithai",
-      "author_url": "https://github.com/jamwithai",
-      "ai_category": "agent",
-      "ai_subcategories": [
-        "rag"
-      ],
-      "summary_zh": "",
-      "summary_en": "",
-      "first_seen": "",
-      "fetched_at": "2026-12-16T11:53:39.196810"
-    },
-    {
-      "rank": 9,
-      "name": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "topics": [
-        "claude-ai",
-        "claude-code",
-        "best-practices",
-        "claude",
-        "claude-code-best-practices",
-        "agentic-engineering",
-        "anthropic",
-        "claude-code-agents",
-        "claude-code-commands",
-        "claude-code-skills",
-        "vibe-coding",
-        "boris",
-        "agentic-ai",
-        "agentic-coding",
-        "agentic-workflow",
-        "ai",
-        "context-engineering",
-        "pakistan",
-        "pakistani-developer",
-        "ai-agents"
-      ],
-      "stars": 70671,
-      "stars_today": 160,
-      "forks": 6989,
-      "author": "shanraisshan",
-      "author_url": "https://github.com/shanraisshan",
-      "ai_category": "agent",
-      "ai_subcategories": [
-        "llm"
-      ],
-      "summary_zh": "",
-      "summary_en": "",
-      "first_seen": "",
-      "fetched_at": "2026-12-16T11:53:39.194226"
-    },
-    {
-      "rank": 10,
-      "name": "aquasecurity/trivy",
-      "url": "https://github.com/aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "language": "Go",
-      "topics": [
-        "security",
-        "security-tools",
-        "docker",
-        "containers",
-        "vulnerability-scanners",
-        "vulnerability-detection",
-        "vulnerability",
-        "golang",
-        "go",
-        "kubernetes",
-        "hacktoberfest",
-        "devsecops",
-        "misconfiguration",
-        "infrastructure-as-code",
-        "iac"
-      ],
-      "stars": 40300,
-      "stars_today": 48,
-      "forks": 1050,
-      "author": "aquasecurity",
-      "author_url": "https://github.com/aquasecurity",
-      "ai_category": "uncategorized",
-      "ai_subcategories": [],
-      "summary_zh": "",
-      "summary_en": "",
-      "first_seen": "",
-      "fetched_at": "2026-12-16T11:53:39.197892"
-    },
-    {
-      "rank": 11,
-      "name": "gofiber/fiber",
-      "url": "https://github.com/gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "language": "Go",
-      "topics": [
-        "go",
-        "golang",
-        "fiber",
-        "web",
-        "fast",
-        "flexible",
-        "friendly",
-        "rest-api",
-        "performance",
-        "nodejs",
-        "express",
-        "framework",
-        "expressjs",
-        "hacktoberfest",
-        "hacktoberfest2020"
-      ],
-      "stars": 40461,
-      "stars_today": 27,
-      "forks": 2290,
-      "author": "gofiber",
-      "author_url": "https://github.com/gofiber",
-      "ai_category": "uncategorized",
-      "ai_subcategories": [],
-      "summary_zh": "",
-      "summary_en": "",
-      "first_seen": "",
-      "fetched_at": "2026-12-16T11:53:39.198467"
-    }
-  ],
+  "new_entrants": [],
   "top_gainers": [
     {
       "rank": 1,
@@ -608,9 +446,9 @@
         "ai-penetration-testing",
         "autonomous-exploit-testing"
       ],
-      "stars": 17160,
-      "stars_today": 2615,
-      "forks": 3044,
+      "stars": 18259,
+      "stars_today": 2614,
+      "forks": 3138,
       "author": "BitterSecurity",
       "author_url": "https://github.com/BitterSecurity",
       "ai_category": "llm",
@@ -620,7 +458,7 @@
       "summary_zh": "",
       "summary_en": "",
       "first_seen": "",
-      "fetched_at": "2026-12-16T11:53:39.195315"
+      "fetched_at": "2026-12-17T06:26:03.189536"
     },
     {
       "rank": 2,
@@ -650,9 +488,9 @@
         "video-editing",
         "video-generation"
       ],
-      "stars": 107794,
-      "stars_today": 2126,
-      "forks": 10152,
+      "stars": 108989,
+      "stars_today": 2118,
+      "forks": 10159,
       "author": "heygen-com",
       "author_url": "https://github.com/heygen-com",
       "ai_category": "agent",
@@ -662,59 +500,10 @@
       "summary_zh": "",
       "summary_en": "",
       "first_seen": "",
-      "fetched_at": "2026-12-16T11:53:39.193700"
+      "fetched_at": "2026-12-17T06:26:03.188156"
     },
     {
-      "rank": 7,
-      "name": "Zaneris/passenger",
-      "url": "https://github.com/Zaneris/passenger",
-      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "language": "C#",
-      "topics": [
-        "avalonia",
-        "csharp",
-        "debugger",
-        "dotnet",
-        "ide",
-        "mcp",
-        "profiler",
-        "roslyn"
-      ],
-      "stars": 1661,
-      "stars_today": 521,
-      "forks": 120,
-      "author": "Zaneris",
-      "author_url": "https://github.com/Zaneris",
-      "ai_category": "mcp",
-      "ai_subcategories": [],
-      "summary_zh": "",
-      "summary_en": "",
-      "first_seen": "",
-      "fetched_at": "2026-12-16T11:53:39.195828"
-    },
-    {
-      "rank": 8,
-      "name": "jamwithai/production-agentic-rag-course",
-      "url": "https://github.com/jamwithai/production-agentic-rag-course",
-      "description": "",
-      "language": "Python",
-      "topics": [],
-      "stars": 10686,
-      "stars_today": 170,
-      "forks": 2333,
-      "author": "jamwithai",
-      "author_url": "https://github.com/jamwithai",
-      "ai_category": "agent",
-      "ai_subcategories": [
-        "rag"
-      ],
-      "summary_zh": "",
-      "summary_en": "",
-      "first_seen": "",
-      "fetched_at": "2026-12-16T11:53:39.196810"
-    },
-    {
-      "rank": 9,
+      "rank": 6,
       "name": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
@@ -741,9 +530,9 @@
         "pakistani-developer",
         "ai-agents"
       ],
-      "stars": 70671,
-      "stars_today": 160,
-      "forks": 6989,
+      "stars": 71619,
+      "stars_today": 753,
+      "forks": 7046,
       "author": "shanraisshan",
       "author_url": "https://github.com/shanraisshan",
       "ai_category": "agent",
@@ -753,7 +542,56 @@
       "summary_zh": "",
       "summary_en": "",
       "first_seen": "",
-      "fetched_at": "2026-12-16T11:53:39.194226"
+      "fetched_at": "2026-12-17T06:26:03.188603"
+    },
+    {
+      "rank": 8,
+      "name": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "language": "C#",
+      "topics": [
+        "avalonia",
+        "csharp",
+        "debugger",
+        "dotnet",
+        "ide",
+        "mcp",
+        "profiler",
+        "roslyn"
+      ],
+      "stars": 1968,
+      "stars_today": 523,
+      "forks": 143,
+      "author": "Zaneris",
+      "author_url": "https://github.com/Zaneris",
+      "ai_category": "mcp",
+      "ai_subcategories": [],
+      "summary_zh": "",
+      "summary_en": "",
+      "first_seen": "",
+      "fetched_at": "2026-12-17T06:26:03.189979"
+    },
+    {
+      "rank": 9,
+      "name": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "description": "",
+      "language": "Python",
+      "topics": [],
+      "stars": 11027,
+      "stars_today": 173,
+      "forks": 2363,
+      "author": "jamwithai",
+      "author_url": "https://github.com/jamwithai",
+      "ai_category": "agent",
+      "ai_subcategories": [
+        "rag"
+      ],
+      "summary_zh": "",
+      "summary_en": "",
+      "first_seen": "",
+      "fetched_at": "2026-12-17T06:26:03.190822"
     }
   ],
   "insight_zh": "",
